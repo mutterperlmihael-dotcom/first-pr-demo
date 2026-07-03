@@ -6,7 +6,7 @@ A demo repository for learning the GitHub pull request workflow.
 
 Clone the repo and explore the files.
 
-## Contribuiting
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
